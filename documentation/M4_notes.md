@@ -1,0 +1,8 @@
+# Night free delivery experiment
+Across 42,000 assigned customers, free delivery increased eight-week night orders by 0.0966 per user (95% CI 0.0670 to 0.1262), or 14.85%. The share ordering at least once rose by 0.35 percentage points (CI −0.43 to 1.14), leaving the conversion effect uncertain. The data suggest more frequent ordering rather than clear evidence of broader adoption.
+
+The 50/50 allocation check (chi-square p=0.339) and pre-launch comparisons found no clear imbalance. All assigned customers count, including zero-order users. Differences are treatment minus control. The script uses two-sided large-sample tests and 95% intervals on absolute differences. Ratio metrics use customer-level delta-method errors. Secondary and weekly tests are exploratory, without multiplicity adjustment. Percent change is relative to the absolute control value. Use absolute differences for negative or near-zero baselines.
+
+Weekly lift fell from 36.57% to −0.03%. The incremental weekly rate was 0.0119 orders/user lower in weeks 5–8 than weeks 1–4 (paired within users, 95% CI −0.0159 to −0.0079). This supports fading impact but does not establish why.
+
+Variable contribution fell ₹12.48 per assigned user (95% CI ₹10.80 to ₹14.16 lower). Use this for the fee decision if store hours remain fixed. M2 allocates shared store costs across observed orders. Allocated margin fell ₹19.17 per user, a descriptive comparison conditional on that allocation. Shared costs do not automatically increase with order count. Avoid a blanket subsidy and test a minimum basket threshold. This experiment compares fee policies, not opening versus closing stores.
